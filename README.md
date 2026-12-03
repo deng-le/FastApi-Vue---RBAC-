@@ -22,19 +22,19 @@
 ​      ➜  Network: http://10.0.0.7:90/
 ​      ➜  press h + enter to show help
 
-**管理员账号密码：**admin/admin123
+**管理员账号密码：** admin/admin123
 
 **项目截图：**
 
-![菜单管理.png](C:/Users/XXB14/Desktop/FastApi+Vue全栈开发- RBAC通用权限系统/用户管理.png)
+![菜单管理.png](用户管理.png)
 
 ---
 
-![菜单管理.png](C:/Users/XXB14/Desktop/FastApi+Vue全栈开发- RBAC通用权限系统/菜单管理.png)
+![菜单管理.png](菜单管理.png)
 
 ---
 
-![菜单管理.png](C:/Users/XXB14/Desktop/FastApi+Vue全栈开发- RBAC通用权限系统/菜单管理.png)
+![菜单管理.png](菜单管理.png)
 
 
 

@@ -1,0 +1,16 @@
+/**
+通用样式代码
+ */
+
+/* 下拉选项存在下划线 */
+a {
+    text-decoration: none;
+}
+
+.app-container {
+    padding: 20px;
+}
+
+.mb8 {
+    margin-bottom: 8px;
+}
